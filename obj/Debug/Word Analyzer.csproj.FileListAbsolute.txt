@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Word Analyzer\bin\Debug\Word Analyzer.exe.config
+C:\Users\HP\source\repos\Word Analyzer\bin\Debug\Word Analyzer.exe
+C:\Users\HP\source\repos\Word Analyzer\bin\Debug\Word Analyzer.pdb
+C:\Users\HP\source\repos\Word Analyzer\obj\Debug\Word Analyzer.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Word Analyzer\obj\Debug\Word Analyzer.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Word Analyzer\obj\Debug\Word Analyzer.exe
+C:\Users\HP\source\repos\Word Analyzer\obj\Debug\Word Analyzer.pdb
